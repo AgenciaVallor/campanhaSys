@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampanhaSys | Inteligência Eleitoral e Gestão de Campanhas 2026</title>
+    <meta name="description"
+        content="O sistema operacional da política moderna. CRM de eleitores, mapa de calor TSE, gestão de equipe e IA política em um só lugar.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="main-nav">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.jpeg" alt="CampanhaSys Logo" id="nav-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Funcionalidades</a></li>
+                <li><a href="#how-it-works">Como Funciona</a></li>
+                <li><a href="#testimonials">Depoimentos</a></li>
+                <li><a href="#plans">Planos</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#" class="btn btn-outline-gold">Agendar Demo</a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- URGENCY TICKER -->
+    <div id="urgency-ticker">
+        <div class="ticker-content">
+            <span>⚡ ELEIÇÕES 2026 SE APROXIMAM · Campanhas que começam organizadas chegam na frente · Cada semana sem
+                dados é um voto perdido · Implantação em 7 dias · Mais de 2.000 coordenações usando o sistema · </span>
+            <span>⚡ ELEIÇÕES 2026 SE APROXIMAM · Campanhas que começam organizadas chegam na frente · Cada semana sem
+                dados é um voto perdido · Implantação em 7 dias · Mais de 2.000 coordenações usando o sistema · </span>
+            <span>⚡ ELEIÇÕES 2026 SE APROXIMAM · Campanhas que começam organizadas chegam na frente · Cada semana sem
+                dados é um voto perdido · Implantação em 7 dias · Mais de 2.000 coordenações usando o sistema · </span>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO -->
+        <section id="hero">
+            <div class="grid-decoration"></div>
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right">
+                    <div class="badge-tag">
+                        <span class="dot"></span>
+                        Campanhas 2026: Prepare-se agora
+                    </div>
+                    <h1>Enquanto você usa planilha, seu adversário <span class="highlight-gold">já sabe quem vai votar
+                            nele.</span></h1>
+                    <p>O CampanhaSys é o único sistema que centraliza CRM de eleitores, mapa de calor territorial,
+                        gestão de equipe e IA política em um só lugar. Campanhas que usam dados vencem. As que usam
+                        achismo, rezam.</p>
+                    <div class="cta-group">
+                        <a href="#" class="btn btn-primary-gold btn-shimmer">Quero ver o CampanhaSys na minha campanha
+                            →</a>
+                        <a href="#" class="btn btn-ghost">Fazer diagnóstico gratuito — 2 min</a>
+                    </div>
+                    <div class="trust-badges">
+                        <div class="badge-item"><i class="fas fa-shield-halved"></i> LGPD Compliant</div>
+                        <div class="badge-item"><i class="fas fa-bolt"></i> Implementação em 24h</div>
+                        <div class="badge-item"><i class="fas fa-users"></i> +2k coordenações</div>
+                    </div>
+                </div>
+                <div class="hero-visual" data-aos="fade-up" data-aos-delay="200">
+                    <div class="dashboard-mockup">
+                        <div class="mockup-header">
+                            <div class="window-controls">
+                                <span class="control red"></span>
+                                <span class="control yellow"></span>
+                                <span class="control green"></span>
+                            </div>
+                            <div class="mockup-title">Dashboard da Campanha</div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="kpi-grid">
+                                <div class="kpi-card">
+                                    <div class="kpi-label">Votos Confirmados</div>
+                                    <div class="kpi-value highlight" data-count="3847">0</div>
+                                    <div class="kpi-trend positive">+23% esta semana</div>
+                                </div>
+                                <div class="kpi-card">
+                                    <div class="kpi-label">Meta da Campanha</div>
+                                    <div class="kpi-value" data-count="8500">0</div>
+                                    <div class="kpi-trend">45% concluída</div>
+                                </div>
+                                <div class="kpi-card">
+                                    <div class="kpi-label">Eleitores no CRM</div>
+                                    <div class="kpi-value" data-count="12450">0</div>
+                                    <div class="kpi-trend positive">+312 hoje</div>
+                                </div>
+                                <div class="kpi-card">
+                                    <div class="kpi-label">Score Médio</div>
+                                    <div class="kpi-value highlight" data-count="78">0<span class="unit">/100</span>
+                                    </div>
+                                    <div class="kpi-trend">Fidelidade IA</div>
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="hero-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BAR -->
+        <section id="trust-bar">
+            <div class="container flex-center">
+                <span class="trust-label">CONFIANÇA E SEGURANÇA</span>
+                <div class="trust-items">
+                    <div class="trust-item"><i class="fab fa-google"></i> Google AI (Gemini)</div>
+                    <div class="trust-item"><i class="fas fa-lock"></i> SSL Secure</div>
+                    <div class="trust-item"><i class="fas fa-shield"></i> LGPD Compliant</div>
+                    <div class="trust-item"><i class="fas fa-key"></i> Dados Criptografados</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAIN SECTION -->
+        <section id="pain">
+            <div class="container narrow" data-aos="fade-up">
+                <div class="gold-rule"></div>
+                <h2>Toda eleição perdida tem uma coisa em comum.</h2>
+                <div class="pain-text">
+                    <p>Não foi falta de voto. Foi falta de controle.</p>
+                    <p>O candidato não sabia quantos eleitores confirmados tinha de verdade — o número que a coordenação
+                        apresentava era estimativa, não dado.</p>
+                    <p>A equipe de rua trabalhava, mas ninguém sabia quanto. Cabo eleitoral sumia por três dias e só
+                        aparecia na véspera.</p>
+                    <p>O bairro que parecia garantido estava frio há semanas. Ninguém tinha visto o mapa.</p>
+                    <p>Isso não é azar. <strong>É ausência de sistema.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BEFORE & AFTER -->
+        <section id="before-after">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag">POR QUE CAMPANHAS PERDEM</div>
+                    <h2>A diferença entre quem vence e quem perde.</h2>
+                    <p class="subtitle">A desorganização custa votos. Veja o que muda quando você opera com
+                        inteligência.</p>
+                </div>
+
+                <div class="comparison-grid">
+                    <div class="comparison-card traditional">
+                        <div class="card-badge danger">JEITO TRADICIONAL</div>
+                        <h3>Sem CampanhaSys</h3>
+                        <ul class="comparison-list">
+                            <li><i class="fas fa-times"></i> Planilhas que somem, quebram ou ficam desatualizadas</li>
+                            <li><i class="fas fa-times"></i> WhatsApp pessoal do cabo eleitoral como único 'sistema'
+                            </li>
+                            <li><i class="fas fa-times"></i> Decisão baseada em achismo e feeling</li>
+                            <li><i class="fas fa-times"></i> Nenhuma visibilidade de quem entrega e quem enrola</li>
+                            <li><i class="fas fa-times"></i> Comunicação igual para todo eleitor — sem segmentação</li>
+                            <li><i class="fas fa-times"></i> Você descobre o problema quando já é tarde demais</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card recommended">
+                        <div class="card-badge primary">RECOMENDADO</div>
+                        <h3>Com CampanhaSys</h3>
+                        <ul class="comparison-list">
+                            <li><i class="fas fa-check"></i> CRM com histórico completo de cada eleitor por bairro,
+                                status e intenção de voto</li>
+                            <li><i class="fas fa-check"></i> Painel de metas diárias por membro — você vê quem entrega
+                                em tempo real</li>
+                            <li><i class="fas fa-check"></i> Mapa de calor com zonas quentes e frias com dados reais do
+                                TSE</li>
+                            <li><i class="fas fa-check"></i> IA analisa a fidelidade do eleitor pelo WhatsApp — score de
+                                0 a 100</li>
+                            <li><i class="fas fa-check"></i> Comunicação segmentada por funil, cidade e bairro</li>
+                            <li><i class="fas fa-check"></i> Você antecipa o problema antes que ele vire derrota</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES (TABS) -->
+        <section id="features">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag">A PLATAFORMA</div>
+                    <h2>Tudo o que sua campanha precisa. Em um só lugar.</h2>
+                    <p class="subtitle">Esqueça a colcha de retalhos de softwares. O CampanhaSys centraliza operação,
+                        inteligência e comunicação.</p>
+                </div>
+
+                <div class="features-wrapper">
+                    <div class="features-tabs">
+                        <button class="feature-tab active" data-feature="crm">
+                            <i class="fas fa-users"></i>
+                            <span>CRM de Eleitores</span>
+                        </button>
+                        <button class="feature-tab" data-feature="mapa">
+                            <i class="fas fa-map-location-dot"></i>
+                            <span>Mapa Estratégico</span>
+                        </button>
+                        <button class="feature-tab" data-feature="equipe">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Gestão de Equipe</span>
+                        </button>
+                        <button class="feature-tab" data-feature="ia">
+                            <i class="fas fa-robot"></i>
+                            <span>Estúdio IA Político</span>
+                        </button>
+                        <button class="feature-tab" data-feature="comunicacao">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Comunicação Segmentada</span>
+                        </button>
+                        <button class="feature-tab" data-feature="whatsapp">
+                            <i class="fas fa-whatsapp"></i>
+                            <span>Fidelidade WhatsApp IA</span>
+                        </button>
+                    </div>
+
+                    <div class="feature-content-panel">
+                        <div id="feature-detail" class="feature-detail animate-in">
+                            <!-- Content injected by JS -->
+                            <div class="feature-info">
+                                <h3 id="feature-title">CRM de Eleitores</h3>
+                                <p class="feature-headline" id="feature-headline">Conheça cada eleitor pelo nome, bairro
+                                    e intenção de voto.</p>
+                                <p class="feature-body" id="feature-body">Cadastre eleitores com nome, telefone,
+                                    ocupação, categoria e status no funil. Registre cada interação — visita, ligação,
+                                    WhatsApp, reunião — com histórico completo.</p>
+                                <ul class="feature-benefits" id="feature-benefits">
+                                    <li><i class="fas fa-check"></i> Funil completo: Não Contatado → Voto Confirmado
+                                    </li>
+                                    <li><i class="fas fa-check"></i> Link público para cadastro porta a porta sem login
+                                    </li>
+                                    <li><i class="fas fa-check"></i> Análise de Persona por IA com base no perfil</li>
+                                </ul>
+                                <div class="feature-stat">
+                                    <span class="stat-value" id="feature-stat-value">12.450</span>
+                                    <span class="stat-label" id="feature-stat-label">Eleitores gerenciados</span>
+                                </div>
+                            </div>
+                            <div class="feature-visual">
+                                <div class="visual-mockup">
+                                    <img src="logo.jpeg" alt="Feature Mockup" id="feature-img">
+                                    <!-- Placeholder image -->
+                                    <div class="visual-overlay"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHARTS DASHBOARD -->
+        <section id="charts-dashboard">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag light">INTELIGÊNCIA EM TEMPO REAL</div>
+                    <h2 class="text-white">Dados que te dão poder de decisão.</h2>
+                    <p class="subtitle light">Pare de operar no escuro. Veja sua campanha inteira em um único painel.
+                    </p>
+                </div>
+
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <h4 class="chart-title">Funil de Conversão de Votos</h4>
+                        <div class="chart-box">
+                            <canvas id="funnel-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="chart-card">
+                        <h4 class="chart-title">Crescimento de Cadastros (30 dias)</h4>
+                        <div class="chart-box">
+                            <canvas id="growth-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="chart-card">
+                        <h4 class="chart-title">Votos Confirmados por Bairro</h4>
+                        <div class="chart-box">
+                            <canvas id="territory-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL PROOF (TESTIMONIALS) -->
+        <section id="testimonials">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag">QUEM USA, RECOMENDA</div>
+                    <h2>Junte-se a centenas de campanhas que pararam de improvisar.</h2>
+                    <div class="gold-rule"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">A organização da equipe de rua mudou completamente. O <strong>mapa
+                                de calor nos mostrou exatamente onde estávamos perdendo votos</strong> — e ainda deu
+                            tempo de virar o jogo.</p>
+                        <div class="testimonial-footer">
+                            <span class="author">Ricardo S.</span>
+                            <span class="role">Coordenador de Campanha · SP</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card featured">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text"><strong>Só o módulo de IA já pagou o sistema.</strong> Minha equipe
+                            de comunicação produz o triplo do conteúdo com metade do tempo.</p>
+                        <div class="testimonial-footer">
+                            <span class="author">Ver. Mariana L.</span>
+                            <span class="role">Candidata à Reeleição · Deputada Estadual</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">O suporte é excelente e o sistema não trava. <strong>Em dia de
+                                eleição, isso é fundamental.</strong> Nunca mais volto para planilha.</p>
+                        <div class="testimonial-footer">
+                            <span class="author">Agência Voto Certo</span>
+                            <span class="role">Consultoria Política · Nacional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS (TIMELINE) -->
+        <section id="how-it-works">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag">IMPLEMENTAÇÃO</div>
+                    <h2>Do caos para o controle em 7 dias.</h2>
+                    <p class="subtitle">Não entregamos apenas o software. Entregamos a inteligência da operação.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-step">
+                        <div class="step-day">Dia 1–2</div>
+                        <div class="step-icon-box"><i class="fas fa-rocket"></i></div>
+                        <h3>Kickoff e Diagnóstico</h3>
+                        <p>Reunião de onboarding, configuração da campanha, hierarquia e permissões definidas.
+                            Importação da base.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-day">Dia 3–4</div>
+                        <div class="step-icon-box"><i class="fas fa-sitemap"></i></div>
+                        <h3>Estrutura Operacional</h3>
+                        <p>Funil de votos configurado. Equipe cadastrada com metas. Workflows de automação ativados.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-day">Dia 5–6</div>
+                        <div class="step-icon-box"><i class="fas fa-map-location-dot"></i></div>
+                        <h3>Inteligência Territorial</h3>
+                        <p>Mapa estratégico com dados do TSE. Bairros priorizados com base em potencial eleitoral real.
+                        </p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-day">Dia 7</div>
+                        <div class="step-icon-box"><i class="fas fa-check-double"></i></div>
+                        <h3>Operação Plena</h3>
+                        <p>Dashboard em tempo real. Equipe com meta. Comunicação segmentada rodando. Você no comando.
+                        </p>
+                    </div>
+                    <div class="timeline-connector"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANS (PRICING) -->
+        <section id="plans">
+            <div class="container" data-aos="fade-up">
+                <div class="section-header">
+                    <div class="section-tag">INVESTIMENTO</div>
+                    <h2>Planos que cabem no fundo eleitoral.</h2>
+                    <p class="subtitle">Escolha a estrutura ideal para o tamanho da sua candidatura.</p>
+                </div>
+
+                <div class="plans-grid">
+                    <div class="plan-card">
+                        <div class="plan-target">VEREADOR / PREFEITO</div>
+                        <h3 class="plan-name">Plano Básico</h3>
+                        <div class="plan-price">Sob Consulta</div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Até 5.000 eleitores no CRM</li>
+                            <li><i class="fas fa-check"></i> App para 10 usuários da equipe</li>
+                            <li><i class="fas fa-check"></i> Mapa básico de eleitores</li>
+                            <li><i class="fas fa-check"></i> Estúdio IA para conteúdo</li>
+                            <li><i class="fas fa-check"></i> Suporte por email</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-navy">Solicitar Proposta</a>
+                    </div>
+
+                    <div class="plan-card featured">
+                        <div class="plan-badge">MAIS POPULAR</div>
+                        <div class="plan-target">DEPUTADO ESTADUAL / FEDERAL</div>
+                        <h3 class="plan-name">Plano Premium</h3>
+                        <div class="plan-price">Sob Consulta</div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Até 50.000 eleitores no CRM</li>
+                            <li><i class="fas fa-check"></i> App para 50 usuários</li>
+                            <li><i class="fas fa-check"></i> Mapa Estratégico com Heatmap TSE</li>
+                            <li><i class="fas fa-check"></i> Estúdio IA para conteúdo</li>
+                            <li><i class="fas fa-check"></i> Análise de fidelidade WhatsApp IA</li>
+                            <li><i class="fas fa-check"></i> Automação de workflows</li>
+                            <li><i class="fas fa-check"></i> Suporte prioritário WhatsApp</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary-gold btn-shimmer">Solicitar Proposta</a>
+                    </div>
+
+                    <div class="plan-card">
+                        <div class="plan-target">MAJORITÁRIA / PARTIDO</div>
+                        <h3 class="plan-name">Plano Plus</h3>
+                        <div class="plan-price">Sob Consulta</div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Eleitores ilimitados</li>
+                            <li><i class="fas fa-check"></i> Usuários ilimitados</li>
+                            <li><i class="fas fa-check"></i> Múltiplos municípios e candidatos</li>
+                            <li><i class="fas fa-check"></i> Dashboard do Presidente consolidado</li>
+                            <li><i class="fas fa-check"></i> Gerente de conta dedicado</li>
+                            <li><i class="fas fa-check"></i> Exportação global de dados</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-navy">Solicitar Proposta</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <div class="container narrow" data-aos="fade-up">
+                <div class="section-header">
+                    <h2>Perguntas frequentes</h2>
+                    <p class="subtitle">O que candidatos, coordenadores e agências costumam perguntar antes de começar.
+                    </p>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Minha equipe de rua vai conseguir usar o sistema?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sim. O sistema tem app mobile e link público de cadastro que qualquer cabo eleitoral usa
+                                sem precisar de treinamento técnico. O coordenador vê tudo em tempo real pelo painel.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Já estou atrasado. Vale a pena começar agora?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sempre vale. A implantação é feita em 7 dias. Mesmo começando tarde, ter controle de
+                                dados na reta final é melhor do que chegar ao dia da eleição no escuro. Campanhas que
+                                entram organizadas nos últimos 60 dias ainda conseguem virar o jogo.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>O sistema é seguro? Meus dados podem vazar?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Dados criptografados com SSL Secure, conformidade total com a LGPD, senhas protegidas com
+                                hash Bcrypt e tokens de sessão com validade controlada. Cada usuário acessa apenas os
+                                dados das campanhas às quais tem permissão.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Serve para campanha pequena, de vereador?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sim. O Plano Básico foi desenhado exatamente para vereadores e prefeitos de municípios
+                                menores, com até 5.000 eleitores no CRM e equipe de até 10 pessoas. O sistema escala com
+                                a sua campanha.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section id="final-cta">
+            <div class="grid-decoration"></div>
+            <div class="container" data-aos="fade-up">
+                <div class="gold-rule"></div>
+                <h2>A eleição não espera você se organizar.</h2>
+                <p>Cada semana sem controle é um eleitor que escapa, um bairro que esfria e um cabo eleitoral que
+                    trabalha sem meta. 2026 está mais perto do que parece — e campanhas organizadas chegam na frente.
+                </p>
+                <div class="cta-group-center">
+                    <a href="#" class="btn btn-primary-gold btn-shimmer">Quero blindar minha campanha agora</a>
+                    <a href="#" class="btn btn-outline-white">Falar com consultor pelo WhatsApp</a>
+                </div>
+                <div class="guarantee-badge">
+                    Implantação acompanhada · Suporte durante toda a campanha · Se em 7 dias sua equipe não estiver
+                    operando com controle total, continuamos até estar.
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="main-footer">
+            <div class="container footer-top">
+                <div class="footer-col about">
+                    <img src="logo.jpeg" alt="CampanhaSys Logo" class="footer-logo">
+                    <p>O sistema operacional da política moderna. Tecnologia, dados e estratégia para mandatos e
+                        campanhas vitoriosas.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Produto</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Funcionalidades</a></li>
+                        <li><a href="#how-it-works">Como Funciona</a></li>
+                        <li><a href="#plans">Planos</a></li>
+                        <li><a href="#">Diagnóstico Gratuito</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Acesso</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Entrar no Sistema</a></li>
+                        <li><a href="#">Contato WhatsApp</a></li>
+                        <li><a href="#">Agendar Demo</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="container footer-bottom">
+                <p class="copyright">© 2026 CampanhaSys Tecnologia LTDA. Todos os direitos reservados.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- WHATSAPP FAB -->
+        <a href="#" class="whatsapp-fab" title="Falar com consultor">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+    </main>
+
+    <!-- JS Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
